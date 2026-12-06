@@ -54,7 +54,7 @@
         </div>
         {{ end }}
 
-        {{ if eq .Params.abstract "TRUE"}}
+        {{ if not .Params.talk.abstract_tbd }}
         <section class="page-section bg-dark text-white" id="detail">
             <div class="container px-4 px-lg-5 text-center">
                 <h2 class="mb-4"><strong>Talk Abstract</strong></h2>
@@ -64,7 +64,7 @@
         </section>
         {{ end }}
 
-        {{ if eq .Params.speaker "TRUE"}}
+        {{ if not .Params.talk.speaker_tbd }}
         <section class="page-section" id="speaker" style="padding-top: 50px !important">
             <div class="container px-4 px-lg-5">
                 <h2 class="text-center mt-0"><strong>About the Speaker</strong></h2>

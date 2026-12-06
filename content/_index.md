@@ -3,14 +3,13 @@ title: Home
 
 covidwarning: "FALSE"
 
-abstract: "FALSE"
-speaker: "FALSE"
-
 talk:
     title: "AstroTours for Kids!"
     speaker: TBD
     time_tbd: False
     location_tbd: False
+    abstract_tbd: True
+    speaker_tbd: True
     month: February
     day: 4
     year: 2027
