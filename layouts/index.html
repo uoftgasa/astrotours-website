@@ -53,18 +53,18 @@
           <center><i class='fas fa-exclamation-triangle' style="font-size: 20px; color:orange"></i>&nbsp;&nbsp;<strong>Face masks are strongly recommended in indoor campus space during AstroTours</strong></center>
         </div>
         {{ end }}
+
+        {{ if eq .Params.abstract "TRUE"}}
         <section class="page-section bg-dark text-white" id="detail">
             <div class="container px-4 px-lg-5 text-center">
                 <h2 class="mb-4"><strong>Talk Abstract</strong></h2>
                 <p class="text-white-75 mb-4 justify-content">{{ .Params.talk.abstract}}</p>
                 <a class="btn btn-light btn-xl js-scroll-trigger" href="#speaker">About the Speaker</a>
-
-
-
-
             </div>
         </section>
+        {{ end }}
 
+        {{ if eq .Params.speaker "TRUE"}}
         <section class="page-section" id="speaker" style="padding-top: 50px !important">
             <div class="container px-4 px-lg-5">
                 <h2 class="text-center mt-0"><strong>About the Speaker</strong></h2>
@@ -80,6 +80,8 @@
                 </div>
             </div>
         </section>
+        {{ end }}
+
 
         <!-- <section class="page-section bg-dark text-white" id="speaker" style="padding-top: 50px !important">
             <div class="container px-4 px-lg-5">
