@@ -13,7 +13,7 @@ To preiew the website locally, do ``hugo serve`` (or ``hugo serve -D`` for draft
 
 ## Modifying CSS
 
-We use scss to build the CSS stylesheet for the website. It makes it easier to, for example upgrade bootstrap version while keeping our own style. To build a new one
+We use scss to build the CSS stylesheet for the website. It makes it easier to, for example upgrade bootstrap version while keeping our own style. To build a new one run
 
 ``npm i bootstrap autoprefixer upath sass shelljs`` and ``node src/build-scss.js`` in the root directory of this repository
 
@@ -22,8 +22,9 @@ We use scss to build the CSS stylesheet for the website. It makes it easier to, 
 1. Check https://www.astro.utoronto.ca/~gasa/astrotours-devel/ to make sure everything is alright
 1. Do ``git checkout release``
 1. And then ``git merge master`` to merge the ``release`` branch with the development ``master`` branch
-1. Finally you can push the ``release`` branch to github, wait >~5 minutes and the updated websiteshould be on http://www.astro.utoronto.ca/astrotours/
+1. Finally you can push the ``release`` branch to github, wait >~5 minutes and the updated website should be on http://www.astro.utoronto.ca/astrotours/
 
-## Location tbd and Time tbd
+## Speaker, Abstract, Location, and Time tbd
 
-You can still update the website even without the location and time confirmed, by setting `time_tbd` and `location_tbd` to `True` in _index.md under content
+You can still update the website even without any of the speaker info, talk abstract, time or location confirmed, by setting the respective XXXXX_tbd flags in content/_index.md. The speaker and abstract flags being set to True means that these sections of the site won't be rendered.
+
