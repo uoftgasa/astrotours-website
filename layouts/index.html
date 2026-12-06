@@ -33,8 +33,16 @@
                         Location TBD in Toronto, Ontario, Canada
                         {{ end }}
                     </p>
+                        {{ if not .Params.talk.abstract_tbd }}
+                        <a class="btn btn-primary btn-xl" href="#detail"> More Details </a>
 
-                        <a class="btn btn-primary btn-xl" href="#detail">More Details</a>
+                        {{ else if not .Params.talk.speaker_tbd }}
+                        <a class="btn btn-primary btn-xl" href="#speaker"> More Details </a>
+
+                        {{ else }}
+                        <a class="btn btn-primary btn-xl" href="#detail"> More Details Coming Soon! </a>
+
+                        {{ end  }}
                         <br>
                         <br>
                         <br>
